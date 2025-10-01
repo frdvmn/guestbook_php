@@ -40,6 +40,11 @@ $messages = $stmt->fetchAll(PDO::FETCH_ASSOC);
 									<div class="date">
 										<?= $msg['created_at'] ?>
 									</div>
+								
+								<a href="delete.php?id=<?= $msg['id'];?>" class="message_delete" 
+								onclick="return confirm('вы уверены, что хотите удалить сообщение <?= $msg['name'];?>  а???')">
+									Удалить
+								</a>
 							</div>
 					<?php endforeach; ?>
 

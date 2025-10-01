@@ -44,3 +44,9 @@ button:hover {
 .error {
 	color: red;
 }
+.message_delete {
+	color: red;
+	text-decoration: none;
+	margin-top: 5px;
+	font-size: 12px;
+}
